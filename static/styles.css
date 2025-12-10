@@ -1,0 +1,200 @@
+/*
+ * TravelBuddy - Custom Styles
+ * A beautiful dark theme with warm accent colors
+ */
+
+/* ===== Fonts ===== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap');
+
+/* ===== Base Container ===== */
+.gradio-container {
+    font-family: 'Source Sans Pro', sans-serif !important;
+    background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%) !important;
+    min-height: 100vh;
+}
+
+/* ===== Header ===== */
+.main-header {
+    text-align: center;
+    padding: 2rem;
+    background: linear-gradient(90deg, rgba(255,179,71,0.1) 0%, rgba(255,107,107,0.1) 100%);
+    border-radius: 20px;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(255,179,71,0.3);
+    backdrop-filter: blur(10px);
+}
+
+.main-header h1 {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 3rem !important;
+    background: linear-gradient(135deg, #FFB347 0%, #FF6B6B 50%, #FFB347 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.main-header p {
+    color: #b8b8d1 !important;
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+
+/* ===== Status Box ===== */
+.status-box {
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    padding: 1rem;
+    border: 1px solid rgba(255,179,71,0.2);
+    margin-bottom: 1rem;
+}
+
+.status-ok {
+    color: #4ade80 !important;
+}
+
+.status-error {
+    color: #f87171 !important;
+}
+
+/* ===== Chatbot ===== */
+.chatbot {
+    background: rgba(15, 12, 41, 0.8) !important;
+    border: 1px solid rgba(255,179,71,0.3) !important;
+    border-radius: 16px !important;
+    min-height: 500px !important;
+}
+
+.chatbot .message {
+    font-family: 'Source Sans Pro', sans-serif !important;
+}
+
+.chatbot .user {
+    background: linear-gradient(135deg, #FFB347 0%, #FF6B6B 100%) !important;
+    color: #1a1a2e !important;
+}
+
+.chatbot .bot {
+    background: rgba(255,255,255,0.1) !important;
+    color: #e8e8f0 !important;
+    border: 1px solid rgba(255,179,71,0.2) !important;
+}
+
+/* ===== Input Field ===== */
+.textbox {
+    background: rgba(255,255,255,0.05) !important;
+    border: 1px solid rgba(255,179,71,0.3) !important;
+    border-radius: 12px !important;
+    color: #e8e8f0 !important;
+}
+
+.textbox:focus {
+    border-color: #FFB347 !important;
+    box-shadow: 0 0 20px rgba(255,179,71,0.2) !important;
+}
+
+/* ===== Buttons ===== */
+.primary-btn {
+    background: linear-gradient(135deg, #FFB347 0%, #FF6B6B 100%) !important;
+    border: none !important;
+    color: #1a1a2e !important;
+    font-weight: 600 !important;
+    border-radius: 10px !important;
+    transition: all 0.3s ease !important;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 30px rgba(255,179,71,0.3) !important;
+}
+
+.secondary-btn {
+    background: rgba(255,255,255,0.1) !important;
+    border: 1px solid rgba(255,179,71,0.3) !important;
+    color: #FFB347 !important;
+    border-radius: 10px !important;
+}
+
+/* ===== Sidebar ===== */
+.sidebar-box {
+    background: rgba(255,255,255,0.05) !important;
+    border: 1px solid rgba(255,179,71,0.2) !important;
+    border-radius: 16px !important;
+    padding: 1.5rem !important;
+}
+
+.sidebar-box h3 {
+    color: #FFB347 !important;
+    font-family: 'Playfair Display', serif !important;
+    border-bottom: 1px solid rgba(255,179,71,0.3);
+    padding-bottom: 0.5rem;
+}
+
+/* ===== City Tags ===== */
+.city-tag {
+    display: inline-block;
+    background: rgba(255,179,71,0.2);
+    color: #FFB347;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin: 4px;
+    font-size: 0.9rem;
+}
+
+/* ===== Dropdown ===== */
+.dropdown {
+    background: rgba(255,255,255,0.05) !important;
+    border: 1px solid rgba(255,179,71,0.3) !important;
+    color: #e8e8f0 !important;
+}
+
+/* ===== Examples Table ===== */
+.examples-table {
+    background: transparent !important;
+}
+
+.examples-table button {
+    background: rgba(255,179,71,0.1) !important;
+    border: 1px solid rgba(255,179,71,0.3) !important;
+    color: #e8e8f0 !important;
+    border-radius: 8px !important;
+    transition: all 0.2s ease !important;
+}
+
+.examples-table button:hover {
+    background: rgba(255,179,71,0.2) !important;
+    border-color: #FFB347 !important;
+}
+
+/* ===== Accordion ===== */
+.accordion {
+    background: rgba(255,255,255,0.02) !important;
+    border: 1px solid rgba(255,179,71,0.2) !important;
+    border-radius: 12px !important;
+}
+
+/* ===== Footer ===== */
+.footer {
+    text-align: center;
+    color: #6b6b8a;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+/* ===== Tips List ===== */
+.tips-list {
+    color: #b8b8d1;
+    font-size: 0.9rem;
+}
+
+.tips-list li {
+    margin-bottom: 0.5rem;
+}
+
+/* ===== Section Headers ===== */
+.section-header {
+    color: #FFB347;
+    margin-top: 1rem;
+}
+
